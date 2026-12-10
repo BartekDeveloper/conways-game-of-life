@@ -1,0 +1,1 @@
+clang ./main.c -o chess.exe -Wall -Wextra -std=c23
